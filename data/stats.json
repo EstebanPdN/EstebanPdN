@@ -1,11 +1,11 @@
 {
-  "updated_on": "2026-11-15",
+  "updated_on": "2026-12-15",
   "avatar_url": "https://avatars.githubusercontent.com/u/72305261?v=4",
-  "repositories": 11,
-  "stars": 1953,
-  "followers": 241,
-  "commits": 316,
-  "additions": 7110120,
-  "deletions": 535969,
+  "repositories": 15,
+  "stars": 2294,
+  "followers": 276,
+  "commits": 507,
+  "additions": 9523957,
+  "deletions": 3397321,
   "scope": "Owned public repositories; unique authored commits reachable from current default branches; profile repository excluded from commit and line totals. Stars exclude forks. Line totals measure additions/deletions, including non-code text and merge diffs, not the size of the current codebase."
 }
