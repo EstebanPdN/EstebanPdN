@@ -3,6 +3,7 @@ from datetime import date
 from hashlib import sha256
 import json
 import unittest
+from unittest.mock import patch
 from xml.etree import ElementTree
 
 import update_profile as profile
@@ -17,6 +18,26 @@ def luminance(color):
 
 
 class ProfileTests(unittest.TestCase):
+    def test_paginated_stats_count_each_authored_commit_once(self):
+        config = {"username": "example", "exclude_commit_repositories": []}
+        repo = {"nameWithOwner": "example/demo", "isFork": False, "stargazerCount": 3,
+                "defaultBranchRef": {"target": {"oid": "head"}}}
+        user = {"user": {"id": "author", "repositories": {
+            "nodes": [repo], "pageInfo": {"hasNextPage": False}}}}
+
+        def page(ids, cursor=None):
+            return {"repository": {"object": {"history": {
+                "pageInfo": {"hasNextPage": bool(cursor), "endCursor": cursor},
+                "nodes": [{"oid": oid, "additions": 2, "deletions": 1} for oid in ids]}}}}
+
+        with (
+            patch.object(profile, "api", return_value={"followers": 1, "avatar_url": ""}),
+            patch.object(profile, "graphql", side_effect=[user, page("ab", "next"), page("bc")]) as query,
+        ):
+            stats = profile.collect_stats(config, date(2026, 12, 15))
+        self.assertEqual(query.call_args.kwargs["after"], "next")
+        self.assertEqual((stats["commits"], stats["additions"], stats["deletions"]), (3, 6, 3))
+
     def test_stats_fit_and_remain_legible_in_both_themes(self):
         config = json.loads((profile.ROOT / "profile.json").read_text())
         stats = json.loads((profile.ROOT / "data/stats.json").read_text())

@@ -91,11 +91,13 @@ def collect_stats(config, today):
     # Match the account's author ID; never count inherited upstream authors.
     seen, commits, additions, deletions = set(), 0, 0, 0
     excluded = {name.lower() for name in config["exclude_commit_repositories"]}
+    # Additions and deletions can require large diffs. Keep each request below
+    # the GraphQL timeout even when several asset-heavy commits land together.
     history_query = """query($owner: String!, $name: String!, $author: ID!,
                               $after: String, $head: String!) {
       repository(owner: $owner, name: $name) {
         object(expression: $head) { ... on Commit {
-          history(first: 100, after: $after, author: {id: $author}) {
+          history(first: 15, after: $after, author: {id: $author}) {
             pageInfo { hasNextPage endCursor }
             nodes { oid additions deletions }
           }
