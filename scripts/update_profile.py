@@ -3,10 +3,12 @@
 
 import argparse
 import calendar
+from hashlib import sha256
 import io
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import time
 from datetime import date, datetime
@@ -167,6 +169,7 @@ def render(config, stats, avatar, today, dark):
              if dark else
              {"bg": "#ffffff", "text": "#24292f", "key": "#953800",
               "value": "#0550ae", "muted": "#8c959f", "green": "#1a7f37", "red": "#cf222e"})
+    theme["secondary"] = "#8b98a8" if dark else "#616d79"
     website_label = config["website"].removeprefix("https://").removeprefix("http://").rstrip("/")
     elements = []
     def text(x, y, value, color="text", size=FONT_SIZE, extra=""):
@@ -202,21 +205,25 @@ def render(config, stats, avatar, today, dark):
     row(350, "Discord", config["discord"])
     row(372, "Website", website_label)
     section(418, "GitHub Stats")
-    text(TEXT_X, 442, "Repos:", "key")
-    text(TEXT_X + 65, 442, f'{stats["repositories"]:,}', "value")
-    text(TEXT_X + 105, 442, "[public]", "muted")
+
+    def count(y, label, value, scope):
+        number = f"{value:,}"
+        x = TEXT_X + (len(label) + 1) * CELL
+        text(TEXT_X, y, label, "key")
+        text(x, y, number, "value")
+        text(x + (len(number) + 1) * CELL, y, scope, "secondary")
+
+    count(442, "Repos:", stats["repositories"], "[public]")
     text(787, 442, "Stars:", "key")
     text(TEXT_RIGHT, 442, f'{stats["stars"]:,}', "value", extra='text-anchor="end"')
-    text(TEXT_X, 464, "Commits:", "key")
-    text(TEXT_X + 84, 464, f'{stats["commits"]:,}', "value")
-    text(TEXT_X + 135, 464, "[owned public]", "muted")
+    count(464, "Commits:", stats["commits"], "[owned public]")
     text(787, 464, "Followers:", "key")
     text(TEXT_RIGHT, 464, f'{stats["followers"]:,}', "value", extra='text-anchor="end"')
     text(TEXT_X, 486, "Lines changed:", "key")
     text(738, 486, f'+{stats["additions"]:,}', "green", extra='text-anchor="end"')
-    text(756, 486, "/", "muted")
-    text(862, 486, f'-{stats["deletions"]:,}', "red", extra='text-anchor="end"')
-    text(TEXT_RIGHT, 486, stats["updated_on"], "muted", size=11, extra='text-anchor="end"')
+    text(756, 486, "/", "secondary")
+    text(888, 486, f'-{stats["deletions"]:,}', "red", extra='text-anchor="end"')
+    text(TEXT_RIGHT, 486, stats["updated_on"], "secondary", size=11, extra='text-anchor="end"')
     description = f'OS: {config["os"]}. Uptime: {uptime(config["birthday"], today)}. Hardware: {config["hardware"]}. IDE: {config["ide"]}. Programming: {config["programming"]}. Computer languages: {config["computer"]}. Languages: {config["languages"]}. Hobbies.Software: {config["hobbies"][0]}. Hobbies.Hardware: {config["hobbies"][1]}. Email: {config["email"]}. Discord: {config["discord"]}. Website: {website_label}. Public repositories: {stats["repositories"]}. Stars: {stats["stars"]}. Authored commits in owned public repositories: {stats["commits"]}. Followers: {stats["followers"]}. Line additions: {stats["additions"]}. Line deletions: {stats["deletions"]}.'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-labelledby="title description">
 <title id="title">{escape(config["username"])} — GitHub profile</title>
@@ -226,6 +233,15 @@ def render(config, stats, avatar, today, dark):
 {chr(10).join(elements)}
 </svg>
 '''
+
+
+def card_links(readme, cards):
+    """Only change a card's cache key when the rendered SVG changes."""
+    for name, svg in cards.items():
+        key = sha256(svg.encode()).hexdigest()[:12]
+        pattern = re.escape("assets/" + name) + r'(?:\?v=[\w-]+)?(?=")'
+        readme = re.sub(pattern, f"assets/{name}?v={key}", readme)
+    return readme
 
 
 def main():
@@ -244,8 +260,11 @@ def main():
     # Build everything before replacing the previous known-good output.
     cards = {name: render(config, stats, avatar, today, dark)
              for name, dark in [("profile-card-dark.svg", True), ("profile-card-light.svg", False)]}
+    readme = ROOT / "README.md"
+    updated = card_links(readme.read_text(), cards)
     for name, svg in cards.items():
         (ROOT / "assets" / name).write_text(svg)
+    readme.write_text(updated)
     (ROOT / "data/stats.json").write_text(json.dumps(stats, indent=2) + "\n")
     (ROOT / "assets/avatar.txt").write_text("\n".join(avatar) + "\n")
     print(f'Updated {config["username"]}: {uptime(config["birthday"], today)}; '

@@ -7,6 +7,7 @@ contribute to the statistics; private projects are not disclosed.
 
 ```sh
 python -m pip install -r requirements.txt
+python -m unittest discover -s scripts
 python scripts/update_profile.py
 ```
 
@@ -18,4 +19,6 @@ background colors are `#0d1117` for dark mode and `#ffffff` for light mode.
 
 For deterministic previews, use `--offline --date YYYY-MM-DD`; offline mode
 reuses the last fetched public statistics and saved ASCII portrait. Generated
-SVGs, the ASCII avatar and the statistics receipt remain tracked.
+SVGs, the ASCII avatar and the statistics receipt remain tracked. The script also
+updates the two card URLs in the README when their SVG contents change. Include
+the README when committing a refreshed card.
