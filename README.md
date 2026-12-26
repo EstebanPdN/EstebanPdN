@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-card-dark.svg?v=a9efe3cbbea2">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-card-light.svg?v=af1e5e7219f6">
-  <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="assets/profile-card-dark.svg?v=a9efe3cbbea2" width="1040">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-card-dark.svg?v=e83c67ddb47d">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-card-light.svg?v=83c57c627fad">
+  <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="assets/profile-card-dark.svg?v=e83c67ddb47d" width="1040">
 </picture>
 
 <p>
