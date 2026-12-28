@@ -6,9 +6,9 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/info-support-heading-dark.svg?v=b8f98b422b60">
-    <source media="(prefers-color-scheme: light)" srcset="assets/info-support-heading-light.svg?v=6eb04cda0675">
-    <img src="assets/info-support-heading-dark.svg?v=b8f98b422b60" alt="Info and Support" width="1040" align="left">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/info-support-heading-dark.svg?v=no-indent-20261104">
+    <source media="(prefers-color-scheme: light)" srcset="assets/info-support-heading-light.svg?v=no-indent-20261104">
+    <img src="assets/info-support-heading-dark.svg?v=no-indent-20261104" alt="Info and Support" width="1040" align="left">
   </picture>
   <a href="https://estebanpdn.github.io/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg">
@@ -30,22 +30,6 @@
     <source media="(prefers-color-scheme: light)" srcset="assets/link-patreon-light.svg">
     <img src="assets/link-patreon-dark.svg" alt="Support on Patreon" width="1040" align="left">
   </picture></a>
-  <br clear="all">
-</p>
-
-### Esteban’s Forge · December 2026
-
-| Project | Version | What’s new |
-| :--- | :--- | :--- |
-| [forge.store](https://github.com/EstebanPdN/forge.store/releases/tag/v2.3) | `v2.3` | Fixes Wind Waker 3D downloads. |
-| [Wind Waker 3D](https://github.com/EstebanPdN/wind-waker-3d/releases/tag/beta-01) | `beta-01` | Touch controls for items and charts. New 3DS only. |
-| [Forge 3DS Converter](https://github.com/EstebanPdN/forge-3ds-converter/releases/tag/v2.4) | `v2.4` | Converts Wind Waker and uses less RAM for Twilight Princess. |
-| [Twilight Princess 3D](https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.2) | `v1.2` | Adds optional gyro aiming while locked on. |
-| [Starwing 3DS](https://github.com/EstebanPdN/starwing-3ds/releases/tag/v2.0) | `v2.0` | Now runs on Old 3DS, Old 3DS XL and 2DS. |
-| [Super Mario 64 3DS](https://github.com/EstebanPdN/super-mario-64-3ds/releases/tag/v1.0) | `v1.0` | Runs at 30 FPS on Old 3DS and 60 FPS on New 3DS. |
-| [Skyward Sword 3D](https://github.com/EstebanPdN/skyward-sword-3d) | `Experimental` | Swing the sword with touch gestures on New 3DS. Source code only. |
-
-<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/development-heading-dark.svg?v=no-indent-20261104">
     <source media="(prefers-color-scheme: light)" srcset="assets/development-heading-light.svg?v=no-indent-20261104">
