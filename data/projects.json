@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "forge.store",
+    "name": "forge.store",
+    "tag": "v2.3",
+    "summary": "Fixes Wind Waker 3D downloads."
+  },
+  {
+    "repo": "wind-waker-3d",
+    "name": "Wind Waker 3D",
+    "tag": "beta-01",
+    "summary": "Touch controls for items and charts. New 3DS only."
+  },
+  {
+    "repo": "forge-3ds-converter",
+    "name": "Forge 3DS Converter",
+    "tag": "v2.4",
+    "summary": "Adds Wind Waker and uses less RAM for Twilight Princess."
+  },
+  {
+    "repo": "twilight-princess-3d",
+    "name": "Twilight Princess 3D",
+    "tag": "v1.2",
+    "summary": "Adds optional gyro aiming while locked on."
+  },
+  {
+    "repo": "starwing-3ds",
+    "name": "Starwing 3DS",
+    "tag": "v2.0",
+    "summary": "Now runs on Old 3DS, Old 3DS XL and 2DS."
+  },
+  {
+    "repo": "super-mario-64-3ds",
+    "name": "Super Mario 64 3DS",
+    "tag": "v1.0",
+    "summary": "Runs at 30 FPS on Old 3DS and 60 FPS on New 3DS."
+  },
+  {
+    "repo": "skyward-sword-3d",
+    "name": "Skyward Sword 3D",
+    "tag": null,
+    "summary": "Touch gestures for sword swings. Source only for New 3DS."
+  }
+]

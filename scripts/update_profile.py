@@ -19,6 +19,8 @@ from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageEnhance, ImageOps
 
+import forge_projects
+
 ROOT = Path(__file__).resolve().parents[1]
 WIDTH, HEIGHT = 1040, 512
 TEXT_X, TEXT_RIGHT = 419, 1018
@@ -253,10 +255,13 @@ def main():
     args = parser.parse_args()
     config = json.loads((ROOT / "profile.json").read_text())
     today = args.date or datetime.now(ZoneInfo(config["timezone"])).date()
+    projects_file = ROOT / "data/projects.json"
+    projects = json.loads(projects_file.read_text())
     if args.offline:
         stats = json.loads((ROOT / "data/stats.json").read_text())
         avatar = [line.rstrip() for line in (ROOT / "assets/avatar.txt").read_text().splitlines()]
     else:
+        projects = forge_projects.refresh(projects, config, api)
         stats = collect_stats(config, today)
         avatar = make_avatar(stats["avatar_url"])
     # Build everything before replacing the previous known-good output.
@@ -264,8 +269,10 @@ def main():
              for name, dark in [("profile-card-dark.svg", True), ("profile-card-light.svg", False)]}
     readme = ROOT / "README.md"
     updated = card_links(readme.read_text(), cards)
-    for name, svg in cards.items():
+    updated, rows = forge_projects.render(updated, projects, config["username"], today)
+    for name, svg in {**cards, **rows}.items():
         (ROOT / "assets" / name).write_text(svg)
+    projects_file.write_text(json.dumps(projects, ensure_ascii=False, indent=2) + "\n")
     readme.write_text(updated)
     (ROOT / "data/stats.json").write_text(json.dumps(stats, indent=2) + "\n")
     (ROOT / "assets/avatar.txt").write_text("\n".join(avatar) + "\n")
