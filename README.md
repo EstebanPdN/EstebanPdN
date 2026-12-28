@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@91061e74b7da74c5afcde277697f95226119afd2/assets/profile-card-dark.svg?v=702da80eb80a">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@91061e74b7da74c5afcde277697f95226119afd2/assets/profile-card-light.svg?v=2a79b049481d">
-  <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@91061e74b7da74c5afcde277697f95226119afd2/assets/profile-card-dark.svg?v=702da80eb80a" width="1040">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@71681c206637cf930eb7a855d80de40354579b91/assets/profile-card-dark.svg?v=3def3dc30064">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@71681c206637cf930eb7a855d80de40354579b91/assets/profile-card-light.svg?v=c5450105f738">
+  <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@71681c206637cf930eb7a855d80de40354579b91/assets/profile-card-dark.svg?v=3def3dc30064" width="1040">
 </picture>
 
 <p>
