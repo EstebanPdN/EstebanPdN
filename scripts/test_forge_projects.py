@@ -94,3 +94,23 @@ class ProjectTests(unittest.TestCase):
         self.assertIn(new + first.replace("v=111111111111", "v=333333333333"), pinned)
         self.assertIn(old + second, pinned)
         self.assertEqual(image_links(after, pinned, "3" * 40), pinned)
+
+    def test_profile_columns_and_short_link(self):
+        # Check the generated output alongside the static contact and development rows.
+        _, generated = forge.render(self.readme, self.projects, "example", date(2027, 9, 1))
+        for theme in ("light", "dark"):
+            assets = {name: svg for name, svg in generated.items() if name.endswith(f"-{theme}.svg")}
+            for base in ("info-support-heading", "link-website", "link-discord", "link-patreon",
+                         "development-heading", "development-paragraph", "development-process"):
+                name = f"{base}-{theme}.svg"
+                assets[name] = (ROOT / "assets" / name).read_text()
+            for name, svg in assets.items():
+                with self.subTest(name=name):
+                    root = ElementTree.fromstring(svg)
+                    self.assertEqual(root.get("preserveAspectRatio"), "none")
+                    self.assertEqual(root.get("width"), "1040")
+                    text = root.findall("{*}text")
+                    self.assertEqual(text[0].get("x"), "22" if "-heading-" in name else "56")
+                    if name.startswith("link-discord-"):
+                        self.assertEqual(text[-1].text, "estebanpdn.github.io/discord")
+        self.assertIn('href="https://estebanpdn.github.io/discord"', self.readme)

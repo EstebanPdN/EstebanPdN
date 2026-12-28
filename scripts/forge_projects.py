@@ -63,15 +63,17 @@ def graphic(theme, label, fields):
     dark = theme == "dark"
     text, link, version, muted = (("#c9d1d9", "#a5d6ff", "#ffa657", "#616e7f")
                                   if dark else ("#24292f", "#0550ae", "#953800", "#8c959f"))
+    # Match the 22px section margin and 56px text column of the contact rows.
+    # Avoid centering a narrower viewBox when the scaled height rounds to whole pixels.
     height = 30 if fields else 44
     title = escape(label, quote=True)
     lines = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="{height}" '
-        f'viewBox="0 0 1040 {height}" role="img" aria-label="{title}"><title>{title}</title>',
+        f'viewBox="0 0 1040 {height}" preserveAspectRatio="none" role="img" aria-label="{title}"><title>{title}</title>',
         STYLE,
     ]
     if fields:
-        for x, color, field in zip((22, 254, 406), (link, version, text), fields):
+        for x, color, field in zip((56, 280, 424), (link, version, text), fields):
             lines.append(f'<text x="{x}" y="20" fill="{color}">{escape(field, quote=False)}</text>')
         lines.append(f'<path d="M1004 20L1015 9M1006 9H1015V18" fill="none" stroke="{link}" '
                      'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>')

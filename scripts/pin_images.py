@@ -7,7 +7,7 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[1]
 IMAGE = re.compile(
     r'(https://cdn\.jsdelivr\.net/gh/[^/"]+/[^/@"]+@)(main|[0-9a-f]{40})'
-    r'/(assets/(?:profile-card|forge-[\w-]+)-(?:light|dark)\.svg)\?v=([0-9a-f]{12})(?=")'
+    r'/(assets/(?:profile-card|forge-[\w-]+|info-support-heading|link-[\w-]+|development-[\w-]+)-(?:light|dark)\.svg)\?v=([0-9a-f]{12})(?=")'
 )
 
 
