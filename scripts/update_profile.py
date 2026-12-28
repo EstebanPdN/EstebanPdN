@@ -20,6 +20,7 @@ from zoneinfo import ZoneInfo
 from PIL import Image, ImageEnhance, ImageOps
 
 import forge_projects
+from pin_images import image_links
 
 ROOT = Path(__file__).resolve().parents[1]
 WIDTH, HEIGHT = 1040, 512
@@ -273,7 +274,7 @@ def main():
     for name, svg in {**cards, **rows}.items():
         (ROOT / "assets" / name).write_text(svg)
     projects_file.write_text(json.dumps(projects, ensure_ascii=False, indent=2) + "\n")
-    readme.write_text(updated)
+    readme.write_text(image_links(updated, readme.read_text()))
     (ROOT / "data/stats.json").write_text(json.dumps(stats, indent=2) + "\n")
     (ROOT / "assets/avatar.txt").write_text("\n".join(avatar) + "\n")
     print(f'Updated {config["username"]}: {uptime(config["birthday"], today)}; '

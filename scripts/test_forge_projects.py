@@ -5,6 +5,7 @@ import unittest
 from xml.etree import ElementTree
 
 import forge_projects as forge
+from pin_images import image_links
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = {"username": "example", "timezone": "America/Los_Angeles"}
@@ -81,3 +82,15 @@ class ProjectTests(unittest.TestCase):
                 self.assertEqual(root.get("height"), "30")
                 self.assertEqual(len(root.findall("{*}text")), 3)
                 self.assertIsNotNone(root.find("{*}path"))
+
+    def test_pin_only_changed_images(self):
+        base = "https://cdn.jsdelivr.net/gh/example/example@"
+        old, new = "1" * 40, "2" * 40
+        first = '/assets/profile-card-dark.svg?v=111111111111"'
+        second = '/assets/forge-store-light.svg?v=222222222222"'
+        before = base + old + first + base + old + second
+        after = before.replace(old, "main").replace("v=111111111111", "v=333333333333")
+        pinned = image_links(after, before, new)
+        self.assertIn(new + first.replace("v=111111111111", "v=333333333333"), pinned)
+        self.assertIn(old + second, pinned)
+        self.assertEqual(image_links(after, pinned, "3" * 40), pinned)

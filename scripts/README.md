@@ -16,7 +16,9 @@ month in Los Angeles. Links open the release or the repository if unreleased.
 The script replaces only the marked project block and the card image keys
 in the README. Changed graphics get new cache keys. A failed request stops
 the run before the commit step. If nothing changed, the workflow skips the
-commit.
+commit. When images change, the workflow commits them first, then runs
+`python scripts/pin_images.py` to link the README to that exact revision.
+Both commits are pushed together so cached graphics cannot mask new data.
 
 ```sh
 python -m pip install -r requirements.txt
