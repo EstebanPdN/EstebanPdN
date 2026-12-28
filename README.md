@@ -16,9 +16,9 @@
     <img src="assets/link-website-dark.svg" alt="Check my website" width="1040" align="left">
   </picture></a>
   <a href="https://discord.com/servers/esteban-s-forge-1533248895663210506"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/link-discord-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/link-discord-light.svg">
-    <img src="assets/link-discord-dark.svg" alt="Join Discord" width="1040" align="left">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/link-discord-dark.svg?v=forge-server">
+    <source media="(prefers-color-scheme: light)" srcset="assets/link-discord-light.svg?v=forge-server">
+    <img src="assets/link-discord-dark.svg?v=forge-server" alt="Join Discord" width="1040" align="left">
   </picture></a>
   <!-- <a href="https://ko-fi.com/estebanpdn"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/link-kofi-dark.svg">
