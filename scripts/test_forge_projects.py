@@ -110,7 +110,14 @@ class ProjectTests(unittest.TestCase):
                     self.assertEqual(root.get("preserveAspectRatio"), "none")
                     self.assertEqual(root.get("width"), "1040")
                     text = root.findall("{*}text")
-                    self.assertEqual(text[0].get("x"), "22" if "-heading-" in name else "56")
+                    if name.startswith("link-"):
+                        self.assertEqual(text[0].get("x"), "87")
+                        if name.startswith("link-website-"):
+                            self.assertIn('translate(56 1)', svg)
+                        else:
+                            self.assertEqual(root.find("{*}svg").get("x"), "56")
+                    else:
+                        self.assertEqual(text[0].get("x"), "22" if "-heading-" in name else "56")
                     if name.startswith("link-discord-"):
                         self.assertEqual(text[-1].text, "estebanpdn.github.io/discord")
         self.assertIn('href="https://estebanpdn.github.io/discord"', self.readme)
