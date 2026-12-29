@@ -8,8 +8,8 @@
   {
     "repo": "wind-waker-3d",
     "name": "Wind Waker 3D",
-    "tag": "beta-01",
-    "summary": "Touch controls for items and charts. New 3DS only."
+    "tag": "beta-02",
+    "summary": "Old 3DS, Old 3DS XL and 2DS support (GC Mode)"
   },
   {
     "repo": "forge-3ds-converter",

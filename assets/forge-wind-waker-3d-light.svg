@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="30" viewBox="0 0 1040 30" preserveAspectRatio="none" role="img" aria-label="Wind Waker 3D · beta-01 — Touch controls for items and charts. New 3DS only."><title>Wind Waker 3D · beta-01 — Touch controls for items and charts. New 3DS only.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="30" viewBox="0 0 1040 30" preserveAspectRatio="none" role="img" aria-label="Wind Waker 3D · beta-02 — Old 3DS, Old 3DS XL and 2DS support (GC Mode)"><title>Wind Waker 3D · beta-02 — Old 3DS, Old 3DS XL and 2DS support (GC Mode)</title>
 <style>text{font-family:SFMono-Regular,Consolas,Liberation Mono,monospace;font-size:16px;font-variant-ligatures:none}</style>
 <text x="56" y="20" fill="#0550ae">Wind Waker 3D</text>
-<text x="280" y="20" fill="#953800">beta-01</text>
-<text x="424" y="20" fill="#24292f">Touch controls for items and charts. New 3DS only.</text>
+<text x="280" y="20" fill="#953800">beta-02</text>
+<text x="424" y="20" fill="#24292f">Old 3DS, Old 3DS XL and 2DS support (GC Mode)</text>
 <path d="M1004 20L1015 9M1006 9H1015V18" fill="none" stroke="#0550ae" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
