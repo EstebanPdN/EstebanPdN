@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@71681c206637cf930eb7a855d80de40354579b91/assets/profile-card-dark.svg?v=3def3dc30064">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@71681c206637cf930eb7a855d80de40354579b91/assets/profile-card-light.svg?v=c5450105f738">
-  <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@71681c206637cf930eb7a855d80de40354579b91/assets/profile-card-dark.svg?v=3def3dc30064" width="1040">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@be14914e7256e460df72c3c3eaf1c97f12b2ff4a/assets/profile-card-dark.svg?v=db05a4280f1f">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@be14914e7256e460df72c3c3eaf1c97f12b2ff4a/assets/profile-card-light.svg?v=2a0aa5d4a342">
+  <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@be14914e7256e460df72c3c3eaf1c97f12b2ff4a/assets/profile-card-dark.svg?v=db05a4280f1f" width="1040">
 </picture>
 
 <p>
@@ -41,10 +41,10 @@
     <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-store-light.svg?v=7a09dbcffbc4">
     <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-store-dark.svg?v=786c1e9fdf44" alt="forge.store · v2.3 — Fixes Wind Waker 3D downloads." width="1040" align="left">
   </picture></a>
-  <a href="https://github.com/EstebanPdN/wind-waker-3d/releases/tag/beta-01"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-wind-waker-3d-dark.svg?v=f9a4c2588174">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-wind-waker-3d-light.svg?v=23d98af248cc">
-    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-wind-waker-3d-dark.svg?v=f9a4c2588174" alt="Wind Waker 3D · beta-01 — Touch controls for items and charts. New 3DS only." width="1040" align="left">
+  <a href="https://github.com/EstebanPdN/wind-waker-3d/releases/tag/beta-02"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@be14914e7256e460df72c3c3eaf1c97f12b2ff4a/assets/forge-wind-waker-3d-dark.svg?v=2a8efacf5dc9">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@be14914e7256e460df72c3c3eaf1c97f12b2ff4a/assets/forge-wind-waker-3d-light.svg?v=ccdcdfbf0880">
+    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@be14914e7256e460df72c3c3eaf1c97f12b2ff4a/assets/forge-wind-waker-3d-dark.svg?v=2a8efacf5dc9" alt="Wind Waker 3D · beta-02 — Old 3DS, Old 3DS XL and 2DS support (GC Mode)" width="1040" align="left">
   </picture></a>
   <a href="https://github.com/EstebanPdN/forge-3ds-converter/releases/tag/v2.4"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-3ds-converter-dark.svg?v=c99365601745">
