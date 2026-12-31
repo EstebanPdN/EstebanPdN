@@ -2,8 +2,8 @@
   {
     "repo": "forge.store",
     "name": "forge.store",
-    "tag": "v2.3",
-    "summary": "Fixes Wind Waker 3D downloads."
+    "tag": "v2.5",
+    "summary": "Added 19 emulators. Updated mGBA to 0.11.0."
   },
   {
     "repo": "wind-waker-3d",

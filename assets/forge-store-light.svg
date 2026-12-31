@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="30" viewBox="0 0 1040 30" preserveAspectRatio="none" role="img" aria-label="forge.store · v2.3 — Fixes Wind Waker 3D downloads."><title>forge.store · v2.3 — Fixes Wind Waker 3D downloads.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="30" viewBox="0 0 1040 30" preserveAspectRatio="none" role="img" aria-label="forge.store · v2.5 — Added 19 emulators. Updated mGBA to 0.11.0."><title>forge.store · v2.5 — Added 19 emulators. Updated mGBA to 0.11.0.</title>
 <style>text{font-family:SFMono-Regular,Consolas,Liberation Mono,monospace;font-size:16px;font-variant-ligatures:none}</style>
 <text x="56" y="20" fill="#0550ae">forge.store</text>
-<text x="280" y="20" fill="#953800">v2.3</text>
-<text x="424" y="20" fill="#24292f">Fixes Wind Waker 3D downloads.</text>
+<text x="280" y="20" fill="#953800">v2.5</text>
+<text x="424" y="20" fill="#24292f">Added 19 emulators. Updated mGBA to 0.11.0.</text>
 <path d="M1004 20L1015 9M1006 9H1015V18" fill="none" stroke="#0550ae" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
