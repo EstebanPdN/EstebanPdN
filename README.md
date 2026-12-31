@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@51ce913e4ea6032129e21882c028201a39865155/assets/profile-card-dark.svg?v=6bce693b3268">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@51ce913e4ea6032129e21882c028201a39865155/assets/profile-card-light.svg?v=584041d8b091">
-  <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@51ce913e4ea6032129e21882c028201a39865155/assets/profile-card-dark.svg?v=6bce693b3268" width="1040">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/profile-card-dark.svg?v=2b0b59d5f1ac">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/profile-card-light.svg?v=8ac1abbd0835">
+  <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/profile-card-dark.svg?v=2b0b59d5f1ac" width="1040">
 </picture>
 
 <p>
@@ -36,10 +36,10 @@
     <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-projects-heading-light.svg?v=2aa4bef7727d">
     <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-projects-heading-dark.svg?v=b7c78cbb5224" alt="Esteban’s Forge · December 2026" width="1040" align="left">
   </picture>
-  <a href="https://github.com/EstebanPdN/forge.store/releases/tag/v2.3"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-store-dark.svg?v=786c1e9fdf44">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-store-light.svg?v=7a09dbcffbc4">
-    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-store-dark.svg?v=786c1e9fdf44" alt="forge.store · v2.3 — Fixes Wind Waker 3D downloads." width="1040" align="left">
+  <a href="https://github.com/EstebanPdN/forge.store/releases/tag/v2.5"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/forge-store-dark.svg?v=1602b37025e5">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/forge-store-light.svg?v=40f228767b25">
+    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/forge-store-dark.svg?v=1602b37025e5" alt="forge.store · v2.5 — Added 19 emulators. Updated mGBA to 0.11.0." width="1040" align="left">
   </picture></a>
   <a href="https://github.com/EstebanPdN/wind-waker-3d/releases/tag/beta-02"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@be14914e7256e460df72c3c3eaf1c97f12b2ff4a/assets/forge-wind-waker-3d-dark.svg?v=2a8efacf5dc9">
