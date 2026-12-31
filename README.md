@@ -1,35 +1,41 @@
-<picture>
+<p align="center">
+  <a href="https://github.com/EstebanPdN/EstebanPdN/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FEstebanPdN%2FEstebanPdN%2Freleases%3Fper_page%3D100&amp;query=%24.length&amp;label=releases" alt="Published GitHub releases" height="22"></a>
+  <a href="https://github.com/EstebanPdN/EstebanPdN/actions/workflows/update-profile.yml"><img src="https://img.shields.io/github/actions/workflow/status/EstebanPdN/EstebanPdN/update-profile.yml?branch=main&amp;label=GitHub%20profile" alt="Status of GitHub profile" height="22"></a>
+  <a href="https://github.com/EstebanPdN?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FEstebanPdN%2FEstebanPdN%2Fmain%2Fdata%2Fstats.json&amp;query=%24.repositories&amp;label=public+repos&amp;color=7359a5" alt="public repos" height="22"></a>
+  <a href="https://github.com/EstebanPdN?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FEstebanPdN%2FEstebanPdN%2Fmain%2Fdata%2Fstats.json&amp;query=%24.followers&amp;label=followers&amp;color=7359a5" alt="followers" height="22"></a>
+  <a href="https://github.com/EstebanPdN/EstebanPdN/commits/main/"><img src="https://img.shields.io/github/last-commit/EstebanPdN/EstebanPdN?label=updated&amp;color=43678B" alt="Last commit" height="22"></a>
+</p>
+
+<p align="center">
+  <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/profile-card-dark.svg?v=2b0b59d5f1ac">
   <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/profile-card-light.svg?v=8ac1abbd0835">
   <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/profile-card-dark.svg?v=2b0b59d5f1ac" width="1040">
 </picture>
+</p>
 
-<p>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/info-support-heading-dark.svg?v=e12e1ee4185b">
     <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/info-support-heading-light.svg?v=feab0c878aaf">
-    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/info-support-heading-dark.svg?v=e12e1ee4185b" alt="Info and Support" width="1040" align="left">
+    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/info-support-heading-dark.svg?v=e12e1ee4185b" alt="Info and Support" width="1040">
   </picture>
-  <a href="https://estebanpdn.github.io/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@eb5c2d7ae2ad1c7ce004ec723acf482d06673a7e/assets/link-website-dark.svg?v=4cf1645d4c7b">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@eb5c2d7ae2ad1c7ce004ec723acf482d06673a7e/assets/link-website-light.svg?v=f0e0f170cca0">
-    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@eb5c2d7ae2ad1c7ce004ec723acf482d06673a7e/assets/link-website-dark.svg?v=4cf1645d4c7b" alt="Check my website" width="1040" align="left">
-  </picture></a>
-  <a href="https://estebanpdn.github.io/discord"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@eb5c2d7ae2ad1c7ce004ec723acf482d06673a7e/assets/link-discord-dark.svg?v=009aa5c188ae">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@eb5c2d7ae2ad1c7ce004ec723acf482d06673a7e/assets/link-discord-light.svg?v=019c51d39cc6">
-    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@eb5c2d7ae2ad1c7ce004ec723acf482d06673a7e/assets/link-discord-dark.svg?v=009aa5c188ae" alt="Join Discord" width="1040" align="left">
-  </picture></a>
-  <!-- <a href="https://ko-fi.com/estebanpdn"><picture>
+</p>
+
+<p align="center">
+  <a href="https://estebanpdn.github.io/"><img src="https://raw.githubusercontent.com/EstebanPdN/CitroGX/1954162cdf331aaa0b5793b4b95fcc43497b8c1d/docs/images/website.svg" alt="Website" width="142" height="46"></a>
+  <a href="https://estebanpdn.github.io/discord"><img src="https://raw.githubusercontent.com/EstebanPdN/CitroGX/1954162cdf331aaa0b5793b4b95fcc43497b8c1d/docs/images/discord-official.svg" alt="Join Discord" width="166" height="46"></a>
+  <a href="https://www.youtube.com/@EstebansForge"><img src="https://raw.githubusercontent.com/EstebanPdN/CitroGX/1954162cdf331aaa0b5793b4b95fcc43497b8c1d/docs/images/youtube.svg" alt="YouTube" width="142" height="46"></a>
+  <a href="https://www.patreon.com/c/EstebanPdN"><img src="assets/patreon.svg" alt="Support on Patreon" width="216" height="46"></a>
+</p>
+
+<!-- <a href="https://ko-fi.com/estebanpdn"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/link-kofi-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/link-kofi-light.svg">
     <img src="assets/link-kofi-dark.svg" alt="Support on Ko-fi" width="1040" align="left">
   </picture></a> -->
-  <a href="https://www.patreon.com/c/EstebanPdN"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@eb5c2d7ae2ad1c7ce004ec723acf482d06673a7e/assets/link-patreon-dark.svg?v=405ba7371d1f">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@eb5c2d7ae2ad1c7ce004ec723acf482d06673a7e/assets/link-patreon-light.svg?v=f36f0ed604ba">
-    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@eb5c2d7ae2ad1c7ce004ec723acf482d06673a7e/assets/link-patreon-dark.svg?v=405ba7371d1f" alt="Support on Patreon" width="1040" align="left">
-  </picture></a>
+
+<p>
   <!-- forge-projects:start -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-projects-heading-dark.svg?v=b7c78cbb5224">
