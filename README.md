@@ -8,9 +8,9 @@
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/profile-card-dark.svg?v=2b0b59d5f1ac">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/profile-card-light.svg?v=8ac1abbd0835">
-  <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/profile-card-dark.svg?v=2b0b59d5f1ac" width="1040">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@565e6c464fad46276d5ba9896ac0c044953d9121/assets/profile-card-dark.svg?v=67c63e93f159">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@565e6c464fad46276d5ba9896ac0c044953d9121/assets/profile-card-light.svg?v=addb7175fc7b">
+  <img alt="EstebanPdN's GitHub profile: an ASCII portrait and terminal-style personal information and public GitHub statistics" src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@565e6c464fad46276d5ba9896ac0c044953d9121/assets/profile-card-dark.svg?v=67c63e93f159" width="1040">
 </picture>
 </p>
 
@@ -38,9 +38,9 @@
 <p>
   <!-- forge-projects:start -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-projects-heading-dark.svg?v=b7c78cbb5224">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-projects-heading-light.svg?v=2aa4bef7727d">
-    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/forge-projects-heading-dark.svg?v=b7c78cbb5224" alt="Esteban’s Forge · December 2026" width="1040" align="left">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@565e6c464fad46276d5ba9896ac0c044953d9121/assets/forge-projects-heading-dark.svg?v=0a2459938bd0">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@565e6c464fad46276d5ba9896ac0c044953d9121/assets/forge-projects-heading-light.svg?v=b6c819769daf">
+    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@565e6c464fad46276d5ba9896ac0c044953d9121/assets/forge-projects-heading-dark.svg?v=0a2459938bd0" alt="Esteban’s Forge · January 2027" width="1040" align="left">
   </picture>
   <a href="https://github.com/EstebanPdN/forge.store/releases/tag/v2.5"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@32a2af5a5fbad02b0963af33fd633b1f87b17a88/assets/forge-store-dark.svg?v=1602b37025e5">
