@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="218" viewBox="0 0 1040 218" preserveAspectRatio="none" role="img" aria-labelledby="title desc">
+  <title id="title">Use of AI</title>
+  <desc id="desc">Feel free to let AI tools and agents access, clone, and index any of my repos. You can use my original code and documentation for AI training, fine-tuning, or even adapt and reuse my work in your own projects. No need to ask me for permission. All I ask is that you please give credit, respect the applicable licenses, and keep any required notices. This permission doesn't cover game data, game images, or other third-party materials.</desc>
+  <style>text{font-family:SFMono-Regular,Consolas,Liberation Mono,monospace;font-size:16px;white-space:pre;font-variant-ligatures:none}</style>
+  <text x="22" y="32" fill="#24292f">Use of AI</text>
+  <line x1="118" x2="1018" y1="28" y2="28" stroke="#8c959f" stroke-dasharray="4 3"/>
+  <g fill="#953800">
+    <text x="56" y="68">Feel free to let AI tools and agents access, clone, and index any of my repos.</text>
+    <text x="56" y="92">You can use my original code and documentation for AI training, fine-tuning,</text>
+    <text x="56" y="116">or even adapt and reuse my work in your own projects. No need to ask me for permission.</text>
+    <text x="56" y="148">All I ask is that you please give credit, respect the applicable licenses,</text>
+    <text x="56" y="172">and keep any required notices.</text>
+    <text x="56" y="196">This permission doesn't cover game data, game images, or other third-party materials.</text>
+  </g>
+</svg>
