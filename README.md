@@ -92,4 +92,4 @@
 
 ## Use of AI
 
-Everyone has explicit permission to let AI tools and agents access, clone and index this repository. You may provide EstebanPdN’s original code and documentation in this repository to any AI system for context, training or fine-tuning. You may also use AI to adapt and reuse those contributions in new projects, including commercial ones, without asking for further permission. Follow the licenses that apply to the code you use and keep all required notices. This permission excludes game data, game images and other third-party materials.
+Feel free to let AI tools and agents access, clone, and index any of my repos. You can use my original code and documentation for AI training, fine-tuning, or even adapt and reuse my work in your own projects. No need to ask me for permission. All I ask is that you please give credit, respect the applicable licenses, and keep any required notices. This permission doesn't cover game data, game images, or other third-party materials.
