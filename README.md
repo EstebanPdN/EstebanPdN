@@ -87,9 +87,11 @@
     <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/development-process-light.svg?v=7a839a43c837">
     <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@061edab2d5f352c6d359cdd81f693e9fbed3639a/assets/development-process-dark.svg?v=ddcb25df7f53" alt="Learn about the development process" width="1040" align="left">
   </picture></a>
+  <a id="use-of-ai"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@1f3d63bf2e2cc40154ae0f39984651be958336ff/assets/development-permissions-dark.svg?v=3c447e309651">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@1f3d63bf2e2cc40154ae0f39984651be958336ff/assets/development-permissions-light.svg?v=8ada111c3f50">
+    <img src="https://cdn.jsdelivr.net/gh/EstebanPdN/EstebanPdN@1f3d63bf2e2cc40154ae0f39984651be958336ff/assets/development-permissions-dark.svg?v=3c447e309651" alt="Use of AI. Feel free to let AI tools and agents access, clone, and index any of my repos. You can use my original code and documentation for AI training, fine-tuning, or even adapt and reuse my work in your own projects. No need to ask me for permission. All I ask is that you please give credit, respect the applicable licenses, and keep any required notices. This permission doesn't cover game data, game images, or other third-party materials." width="1040" align="left">
+  </picture>
   <br clear="all">
 </p>
-
-## Use of AI
-
-Feel free to let AI tools and agents access, clone, and index any of my repos. You can use my original code and documentation for AI training, fine-tuning, or even adapt and reuse my work in your own projects. No need to ask me for permission. All I ask is that you please give credit, respect the applicable licenses, and keep any required notices. This permission doesn't cover game data, game images, or other third-party materials.
